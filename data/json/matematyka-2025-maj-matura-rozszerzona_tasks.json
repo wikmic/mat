@@ -1,0 +1,693 @@
+[
+    {
+        "task_id": 1,
+        "task_number": "1",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "ciągi i szeregi"
+        ],
+        "context": "W warunkach laboratoryjnych obserwowano dynamikę wzrostu liczebności populacji\npewnego gatunku bakterii. Liczebność 𝑁 populacji bakterii zmienia się w czasie zgodnie\nz zależnością wykładniczą\n𝑁(𝑡) = 𝑁 ⋅𝑘𝑡 dla 𝑡 ≥ 0\n0\ngdzie:\n𝑁 – liczebność populacji w chwili 𝑡 = 0 rozpoczęcia obserwacji,\n0\n𝑘 – stała dodatnia, charakterystyczna dla danego gatunku bakterii i dla warunków\nprzeprowadzenia obserwacji,\n𝑡 – czas wyrażony w godzinach, liczony od chwili 𝑡 = 0 rozpoczęcia obserwacji.\nW chwili rozpoczęcia obserwacji liczebność populacji była równa 10 000, a po dwóch\ngodzinach była równa 15 625.",
+        "exercise": "1. Oblicz, o ile procent wzrastała liczebność populacji tej bakterii w ciągu każdej godziny.\nZapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_1_answer_page_002.png",
+                "page": 2,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Z warunków zadania 𝑁(0) = 10 000, więc 10 000 = 𝑁 ⋅𝑘0 i stąd 𝑁 = 10 000.",
+            "Ponieważ 𝑁(2) = 15 625, więc 15 625 = 10 000⋅𝑘2 i stąd 𝑘 = 1,25. Zatem",
+            "𝑁(𝑡+1) 𝑁 ⋅𝑘𝑡+1",
+            "= = 𝑘 = 1,25",
+            "𝑁(𝑡) 𝑁 ⋅𝑘𝑡",
+            "dla każdego 𝑡 ≥ 0. To oznacza, że w ciągu każdej godziny liczebność populacji zwiększała",
+            "się o 25% ."
+        ],
+        "final_answer": "25%",
+        "requirements": [
+            "V.14"
+        ],
+        "source_page": 2,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 4,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 2
+        },
+        "compact_context": "Zadanie 1\nDane: W warunkach laboratoryjnych obserwowano dynamikę wzrostu liczebności populacji\npewnego gatunku bakterii. Liczebność 𝑁 populacji bakterii zmienia się w czasie zgodnie\nz zależnością wykładniczą\n𝑁(𝑡) = 𝑁 ⋅𝑘𝑡 dla 𝑡 ≥ 0\n0\ngdzie:\n𝑁 – liczebność populacji w chwili 𝑡 = 0 rozpoczęcia obserwacji,\n0\n𝑘 – stała dodatnia, charakterystyczna dla danego gatunku bakterii i dla warunków\nprzeprowadzenia obserwacji,\n𝑡 – czas wyrażony w godzinach, liczony od chwili 𝑡 = 0 rozpoczęcia obserwacji.\nW chwili rozpoczęcia obserwacji liczebność populacji była równa 10 000, a po dwóch\ngodzinach była równa 15 625.\nPolecenie: 1. Oblicz, o ile procent wzrastała liczebność populacji tej bakterii w ciągu każdej godziny.\nZapisz obliczenia.\nOdpowiedź końcowa: 25%\nWymagania CKE: V.14\nRozwiązanie: Z warunków zadania 𝑁(0) = 10 000, więc 10 000 = 𝑁 ⋅𝑘0 i stąd 𝑁 = 10 000. Ponieważ 𝑁(2) = 15 625, więc 15 625 = 10 000⋅𝑘2 i stąd 𝑘 = 1,25. Zatem 𝑁(𝑡+1) 𝑁 ⋅𝑘𝑡+1 = = 𝑘 = 1,25 𝑁(𝑡) 𝑁 ⋅𝑘𝑡 dla każdego 𝑡 ≥ 0. To oznacza, że w ciągu każdej godziny liczebność populacji zwiększała się o 25% ."
+    },
+    {
+        "task_id": 2,
+        "task_number": "2",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "pochodne"
+        ],
+        "context": "",
+        "exercise": "Wykaż, że dla każdej dodatniej liczby rzeczywistej 𝒂 i dla każdej dodatniej liczby\n𝟏\nrzeczywistej 𝒃 takich, że 𝒃 ≠ 𝒂, prawdziwa jest nierówność\n𝟐\n(𝒂+𝟐𝒃)𝟑 > 𝟖𝒂𝟐𝒃+𝟏𝟔𝒂𝒃𝟐",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_2_answer_page_003.png",
+                "page": 3,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I",
+            "Przekształcamy równoważnie nierówność, korzystając ze wzoru na sześcian sumy:",
+            "(𝑎+2𝑏)3 > 8𝑎2𝑏+16𝑎𝑏2",
+            "𝑎3 +6𝑎2𝑏+12𝑎𝑏2 +8𝑏3 −8𝑎2𝑏−16𝑎𝑏2 > 0",
+            "𝑎3 −2𝑎2𝑏−4𝑎𝑏2 +8𝑏3 > 0",
+            "𝑎2(𝑎−2𝑏)−4𝑏2(𝑎−2𝑏) > 0",
+            "(𝑎−2𝑏)(𝑎2 −4𝑏2) > 0",
+            "(𝑎−2𝑏)2(𝑎+2𝑏) > 0",
+            "Z założenia 𝑎 > 0 i 𝑏 > 0, więc 𝑎+2𝑏 > 0.",
+            "Ponieważ 𝑏 ≠ 𝑎, więc 𝑎−2𝑏 ≠ 0 i wtedy (𝑎−2𝑏)2 > 0 jako kwadrat liczby",
+            "rzeczywistej różnej od zera.",
+            "Zatem (𝑎−2𝑏)2(𝑎+2𝑏) jest dodatnie jako iloczyn liczb dodatnich, więc nierówność",
+            "(𝑎−2𝑏)2(𝑎+2𝑏) > 0 jest prawdziwa dla każdej liczby dodatniej 𝑎 i każdej liczby",
+            "dodatniej 𝑏 takich, że 𝑏 ≠ 𝑎. To oznacza, że również nierówność",
+            "(𝑎+2𝑏)3 > 8𝑎2𝑏+16𝑎𝑏2 jest prawdziwa dla każdej dla każdej liczby dodatniej 𝑎",
+            "i każdej liczby dodatniej 𝑏 takich, że 𝑏 ≠ 𝑎. To należało wykazać.",
+            "Sposób II",
+            "Przekształcamy równoważnie nierówność, korzystając ze wzorów na kwadrat sumy i różnicy:",
+            "(𝑎+2𝑏)3 > 8𝑎2𝑏+16𝑎𝑏2",
+            "(𝑎+2𝑏)3 > 8𝑎𝑏(𝑎+2𝑏)"
+        ],
+        "final_answer": "(𝑎+2𝑏)3 > 8𝑎𝑏(𝑎+2𝑏)",
+        "requirements": [
+            "II.R5"
+        ],
+        "source_page": 3,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 5,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 3
+        },
+        "compact_context": "Zadanie 2\nPolecenie: Wykaż, że dla każdej dodatniej liczby rzeczywistej 𝒂 i dla każdej dodatniej liczby\n𝟏\nrzeczywistej 𝒃 takich, że 𝒃 ≠ 𝒂, prawdziwa jest nierówność\n𝟐\n(𝒂+𝟐𝒃)𝟑 > 𝟖𝒂𝟐𝒃+𝟏𝟔𝒂𝒃𝟐\nOdpowiedź końcowa: (𝑎+2𝑏)3 > 8𝑎𝑏(𝑎+2𝑏)\nWymagania CKE: II.R5\nRozwiązanie: Sposób I Przekształcamy równoważnie nierówność, korzystając ze wzoru na sześcian sumy: (𝑎+2𝑏)3 > 8𝑎2𝑏+16𝑎𝑏2 𝑎3 +6𝑎2𝑏+12𝑎𝑏2 +8𝑏3 −8𝑎2𝑏−16𝑎𝑏2 > 0 𝑎3 −2𝑎2𝑏−4𝑎𝑏2 +8𝑏3 > 0 𝑎2(𝑎−2𝑏)−4𝑏2(𝑎−2𝑏) > 0 (𝑎−2𝑏)(𝑎2 −4𝑏2) > 0 (𝑎−2𝑏)2(𝑎+2𝑏) > 0"
+    },
+    {
+        "task_id": 3,
+        "task_number": "3",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "trygonometria",
+            "geometria"
+        ],
+        "context": "W trójkącie równobocznym 𝐴𝐵𝐶 punkt 𝐷 leży na boku 𝐵𝐶. Stosunek pola trójkąta 𝐴𝐵𝐷\n√3−1\ndo pola trójkąta 𝐴𝐷𝐶 jest równy .\n2",
+        "exercise": "3. Oblicz miarę kąta 𝑫𝑨𝑪. Zapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_3_answer_page_005.png",
+                "page": 5,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I",
+            "Przyjmijmy następujące oznaczenia:",
+            "𝑎 – długość boku trójkąta 𝐴𝐵𝐶,",
+            "𝑏 – długość odcinka 𝐴𝐷,",
+            "𝛼 – miara kąta 𝐷𝐴𝐶 𝑏",
+            "(zobacz rysunek).",
+            "Korzystając ze wzoru na pole trójkąta oraz uwzględniając warunki zadania, otrzymujemy:",
+            "⋅𝑎 ⋅𝑏⋅sin(60°−𝛼) √3−1",
+            "⋅𝑎 ⋅𝑏⋅sin𝛼",
+            "sin(60°−𝛼) √3−1",
+            "Stąd i ze wzoru na sinus różnicy kątów otrzymujemy kolejno:",
+            "sin60°⋅cos𝛼−cos60°⋅sin𝛼 √3−1",
+            "cos𝛼 √3−1",
+            "sin60°⋅ −cos60° =",
+            "Zatem kąt 𝐷𝐴𝐶 ma miarę 45°.",
+            "Sposób II",
+            "Trójkąty 𝐴𝐵𝐷 i 𝐴𝐶𝐷 mają wspólną wysokość opuszczoną z wierzchołka 𝐴, więc",
+            "|𝐵𝐷| √3−1",
+            "Oznaczmy 𝑥 = |𝐶𝐷|. Wtedy |𝐵𝐷| = 𝑥. Niech 𝐸 będzie spodkiem wysokości",
+            "trójkąta 𝐴𝐷𝐶 poprowadzonej z wierzchołka 𝐷 (zobacz rysunek)."
+        ],
+        "final_answer": "45°",
+        "requirements": [
+            "VII.R8"
+        ],
+        "source_page": 5,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 6,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 5
+        },
+        "compact_context": "Zadanie 3\nDane: W trójkącie równobocznym 𝐴𝐵𝐶 punkt 𝐷 leży na boku 𝐵𝐶. Stosunek pola trójkąta 𝐴𝐵𝐷\n√3−1\ndo pola trójkąta 𝐴𝐷𝐶 jest równy .\n2\nPolecenie: 3. Oblicz miarę kąta 𝑫𝑨𝑪. Zapisz obliczenia.\nOdpowiedź końcowa: 45°\nWymagania CKE: VII.R8\nRozwiązanie: Sposób I Przyjmijmy następujące oznaczenia: 𝑎 – długość boku trójkąta 𝐴𝐵𝐶, 𝑏 – długość odcinka 𝐴𝐷, 𝛼 – miara kąta 𝐷𝐴𝐶 𝑏 (zobacz rysunek). Korzystając ze wzoru na pole trójkąta oraz uwzględniając warunki zadania, otrzymujemy: ⋅𝑎 ⋅𝑏⋅sin(60°−𝛼) √3−1"
+    },
+    {
+        "task_id": 4,
+        "task_number": "4",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "prawdopodobieństwo",
+            "kombinatoryka"
+        ],
+        "context": "Doświadczenie losowe polega na czterokrotnym rzucie symetryczną sześcienną kostką do\ngry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek.",
+        "exercise": "4. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że otrzymamy co\nnajmniej jeden raz sześć oczek, pod warunkiem że otrzymamy dokładnie dwa razy\npięć oczek. Zapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_4_answer_page_012.png",
+                "page": 12,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Zdarzeniami elementarnymi są wszystkie czteroelementowe wariacje z powtórzeniami ze",
+            "zbioru {1,2,3,4,5,6}. Niech Ω oznacza zbiór wszystkich zdarzeń elementarnych.",
+            "Oznaczmy przez 𝐴 zdarzenie polegające na tym, że otrzymamy co najmniej jeden raz",
+            "sześć oczek, natomiast przez 𝐵 – że otrzymamy dokładnie dwa razy pięć oczek.",
+            "Obliczamy moc zdarzenia 𝐵: |𝐵| = (4)⋅5⋅5 = 150.",
+            "Obliczamy moc zdarzenia 𝐴∩𝐵: |𝐴∩𝐵| = (4)⋅(2)⋅4+(4) = 54.",
+            "Obliczamy prawdopodobieństwo warunkowe 𝑃(𝐴|𝐵):",
+            "𝑃(𝐴∩𝐵) |Ω| |𝐴∩𝐵| 54 9",
+            "𝑃(𝐴|𝐵) = = = = =",
+            "𝑃(𝐵) |𝐵| |𝐵| 150 25"
+        ],
+        "final_answer": "9/25",
+        "requirements": [
+            "XII.R1"
+        ],
+        "source_page": 12,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 8,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 12
+        },
+        "compact_context": "Zadanie 4\nDane: Doświadczenie losowe polega na czterokrotnym rzucie symetryczną sześcienną kostką do\ngry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek.\nPolecenie: 4. Oblicz prawdopodobieństwo zdarzenia polegającego na tym, że otrzymamy co\nnajmniej jeden raz sześć oczek, pod warunkiem że otrzymamy dokładnie dwa razy\npięć oczek. Zapisz obliczenia.\nOdpowiedź końcowa: 9/25\nWymagania CKE: XII.R1\nRozwiązanie: Zdarzeniami elementarnymi są wszystkie czteroelementowe wariacje z powtórzeniami ze zbioru {1,2,3,4,5,6}. Niech Ω oznacza zbiór wszystkich zdarzeń elementarnych. Oznaczmy przez 𝐴 zdarzenie polegające na tym, że otrzymamy co najmniej jeden raz sześć oczek, natomiast przez 𝐵 – że otrzymamy dokładnie dwa razy pięć oczek. Obliczamy moc zdarzenia 𝐵: |𝐵| = (4)⋅5⋅5 = 150. Obliczamy moc zdarzenia 𝐴∩𝐵: |𝐴∩𝐵| = (4)⋅(2)⋅4+(4) = 54. Obliczamy prawdopodobieństwo warunkowe 𝑃(𝐴|𝐵): 𝑃(𝐴∩𝐵) |Ω| |𝐴∩𝐵| 54 9"
+    },
+    {
+        "task_id": 5,
+        "task_number": "5",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "wartość bezwzględna"
+        ],
+        "context": "",
+        "exercise": "Rozwiąż nierówność\n|𝒙−𝟐|−𝟐⋅|𝒙+𝟑| < −𝟐\nZapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_5_answer_page_013.png",
+                "page": 13,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I",
+            "Wyznaczamy przedziały, które wyczerpują zbiór wszystkich liczb rzeczywistych i w których",
+            "nierówność ma różne postaci: (−∞,−3) i [−3,2) i [2,+∞).",
+            "Rozważamy trzy przypadki.",
+            "Przypadek 1. (gdy 𝑥 ∈ (−∞,−3))",
+            "W tym przypadku nierówność ma postać −𝑥 +2+2(𝑥+3) < −2, czyli 𝑥 < −10.",
+            "Stąd otrzymujemy 𝑥 ∈ (−∞,−10).",
+            "Przypadek 2. (gdy 𝑥 ∈ [−3,2))",
+            "W tym przypadku nierówność ma postać −𝑥 +2−2(𝑥+3) < −2, czyli 𝑥 > − .",
+            "Stąd otrzymujemy 𝑥 ∈ (− ,2).",
+            "Przypadek 3. (gdy 𝑥 ∈ [2,+∞))",
+            "W tym przypadku nierówność ma postać 𝑥 −2−2(𝑥+3) < −2, czyli 𝑥 > −6.",
+            "Stąd otrzymujemy 𝑥 ∈ [2,+∞).",
+            "Ostatecznie rozwiązaniami nierówności |𝑥−2|−2⋅|𝑥+3| < −2 są wszystkie liczby ze",
+            "zbioru (−∞,−10)∪(− ,+∞).",
+            "Sposób II (poprzez koniunkcję nierówności)",
+            "Dla każdej liczby rzeczywistej 𝑥 i dla każdej liczby rzeczywistej 𝑎 prawdziwe są",
+            "równoważności:",
+            "(1) |𝑥| < 𝑎 wtedy i tylko wtedy, gdy 𝑥 < 𝑎 i 𝑥 > −𝑎",
+            "(2) |𝑥| > 𝑎 wtedy i tylko wtedy, gdy 𝑥 > 𝑎 lub 𝑥 < −𝑎."
+        ],
+        "final_answer": "𝑥 ∈ (−∞,−10)∪(− ,+∞)",
+        "requirements": [
+            "III.R4"
+        ],
+        "source_page": 13,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 10,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 13
+        },
+        "compact_context": "Zadanie 5\nPolecenie: Rozwiąż nierówność\n|𝒙−𝟐|−𝟐⋅|𝒙+𝟑| < −𝟐\nZapisz obliczenia.\nOdpowiedź końcowa: 𝑥 ∈ (−∞,−10)∪(− ,+∞)\nWymagania CKE: III.R4\nRozwiązanie: Sposób I Wyznaczamy przedziały, które wyczerpują zbiór wszystkich liczb rzeczywistych i w których nierówność ma różne postaci: (−∞,−3) i [−3,2) i [2,+∞). Rozważamy trzy przypadki. Przypadek 1. (gdy 𝑥 ∈ (−∞,−3)) W tym przypadku nierówność ma postać −𝑥 +2+2(𝑥+3) < −2, czyli 𝑥 < −10. Stąd otrzymujemy 𝑥 ∈ (−∞,−10). Przypadek 2. (gdy 𝑥 ∈ [−3,2))"
+    },
+    {
+        "task_id": 6,
+        "task_number": "6",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "ciągi i szeregi"
+        ],
+        "context": "Ciąg (𝑎 ), określony dla każdej liczby naturalnej 𝑛 ≥ 1, jest geometryczny i zbieżny.\n𝑛\nW tym ciągu 𝑎 +𝑎 = 20 i 𝑎2 +𝑎2 = 328.\n1 3 1 3",
+        "exercise": "6. Oblicz sumę wszystkich wyrazów tego ciągu. Rozważ wszystkie przypadki.\nZapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_6_answer_page_016.png",
+                "page": 16,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I",
+            "Niech 𝑞 oznacza iloraz ciągu (𝑎 ). Z warunków 𝑎 +𝑎 = 20 i 𝑎2 +𝑎2 = 328",
+            "𝑛 1 3 1 3",
+            "otrzymujemy:",
+            "𝑎2 +(20−𝑎 )2 = 328",
+            "2𝑎2 −40𝑎 +72 = 0",
+            "𝑎 = 2 ∨ 𝑎 = 18",
+            "Gdy 𝑎 = 2, to 𝑎 = 20−𝑎 = 18 i wtedy 𝑞2 = 9, więc 𝑞 = −3 lub 𝑞 = 3. Dla każdej",
+            "z tych wartości ilorazu ciąg (𝑎 ) jest rozbieżny i tym samym nie są spełnione warunki",
+            "zadania.",
+            "Gdy 𝑎 = 18, to 𝑎 = 20−𝑎 = 2 i wtedy 𝑞2 = , więc 𝑞 = − lub 𝑞 = . Dla każdej",
+            "1 3 1 9 3 3",
+            "z tych wartości 𝑞 ciąg (𝑎 ) jest zbieżny, a ponieważ |− | < 1 oraz | | < 1, więc dla",
+            "obu tych wartości ilorazu istnieje suma wszystkich wyrazów ciągu geometrycznego (𝑎 ).",
+            "Dla 𝑎 = 18 i 𝑞 = − suma 𝑆 wszystkich wyrazów ciągu (𝑎 ) jest równa",
+            "Dla 𝑎 = 18 i 𝑞 = suma 𝑆 wszystkich wyrazów ciągu (𝑎 ) jest równa",
+            "𝑆 = = = 27",
+            "Sposób II",
+            "Niech 𝑞 oznacza iloraz ciągu (𝑎 ). Z warunku 𝑎 +𝑎 = 20 otrzymujemy",
+            "20 𝑎 +𝑎 𝑞2 = 20, więc 𝑎 = i 𝑎 ≠ 0."
+        ],
+        "final_answer": "lub 27",
+        "requirements": [
+            "VI.R2"
+        ],
+        "source_page": 16,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 12,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 16
+        },
+        "compact_context": "Zadanie 6\nDane: Ciąg (𝑎 ), określony dla każdej liczby naturalnej 𝑛 ≥ 1, jest geometryczny i zbieżny.\n𝑛\nW tym ciągu 𝑎 +𝑎 = 20 i 𝑎2 +𝑎2 = 328.\n1 3 1 3\nPolecenie: 6. Oblicz sumę wszystkich wyrazów tego ciągu. Rozważ wszystkie przypadki.\nZapisz obliczenia.\nOdpowiedź końcowa: lub 27\nWymagania CKE: VI.R2\nRozwiązanie: Sposób I Niech 𝑞 oznacza iloraz ciągu (𝑎 ). Z warunków 𝑎 +𝑎 = 20 i 𝑎2 +𝑎2 = 328 𝑛 1 3 1 3 otrzymujemy: 𝑎2 +(20−𝑎 )2 = 328 2𝑎2 −40𝑎 +72 = 0 𝑎 = 2 ∨ 𝑎 = 18 Gdy 𝑎 = 2, to 𝑎 = 20−𝑎 = 18 i wtedy 𝑞2 = 9, więc 𝑞 = −3 lub 𝑞 = 3. Dla każdej"
+    },
+    {
+        "task_id": 7,
+        "task_number": "7",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "trygonometria",
+            "geometria",
+            "ciągi i szeregi"
+        ],
+        "context": "W trapezie 𝐴𝐵𝐶𝐷 o podstawach 𝐴𝐵 i 𝐶𝐷 punkt 𝐸 jest środkiem ramienia 𝐴𝐷,\na punkt 𝐹 jest środkiem ramienia 𝐵𝐶 trapezu. Stosunek pola trapezu 𝐸𝐹𝐶𝐷 do pola\n1\ntrapezu 𝐴𝐵𝐹𝐸 jest równy .\n2\n7. |𝑪𝑫| 𝟏",
+        "exercise": "Wykaż, że = .\n|𝑨𝑩| 𝟓",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_7_answer_page_021.png",
+                "page": 21,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I",
+            "Przyjmijmy następujące oznaczenia:",
+            "𝑎, 𝑏 – długość – odpowiednio – dłuższej i krótszej podstawy trapezu,",
+            "𝑑 – długość odcinka łączącego środki ramion trapezu,",
+            "ℎ – wysokość trapezu.",
+            "Z własności trapezu otrzymujemy 𝑑 = . Trapezy 𝐸𝐹𝐶𝐷 i 𝐴𝐵𝐹𝐸 mają równe",
+            "wysokości oraz stosunek pola trapezu 𝐸𝐹𝐶𝐷 do pola trapezu 𝐴𝐵𝐹𝐸 jest równy , więc",
+            "⋅(𝑑+𝑏)⋅ 1",
+            "2𝑑 +2𝑏 = 𝑎 +𝑑",
+            "𝑑 +2𝑏 = 𝑎",
+            "Stąd i z zależności 𝑑 = otrzymujemy",
+            "𝑎+𝑏 +4𝑏 = 2𝑎",
+            "To należało wykazać.",
+            "Sposób Ia",
+            "Przyjmijmy następujące oznaczenia:",
+            "𝑎, 𝑏 – długość – odpowiednio – dłuższej i krótszej podstawy trapezu,",
+            "𝑑 – długość odcinka łączącego środki ramion trapezu,",
+            "ℎ – wysokość trapezu.",
+            "Trapezy 𝐸𝐹𝐶𝐷 i 𝐴𝐵𝐹𝐸 mają równe wysokości oraz stosunek pola trapezu 𝐸𝐹𝐶𝐷 do pola",
+            "trapezu 𝐴𝐵𝐹𝐸 jest równy , więc"
+        ],
+        "final_answer": "trapezu 𝐴𝐵𝐹𝐸 jest równy , więc",
+        "requirements": [
+            "VIII.11"
+        ],
+        "source_page": 21,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 14,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 21
+        },
+        "compact_context": "Zadanie 7\nDane: W trapezie 𝐴𝐵𝐶𝐷 o podstawach 𝐴𝐵 i 𝐶𝐷 punkt 𝐸 jest środkiem ramienia 𝐴𝐷,\na punkt 𝐹 jest środkiem ramienia 𝐵𝐶 trapezu. Stosunek pola trapezu 𝐸𝐹𝐶𝐷 do pola\n1\ntrapezu 𝐴𝐵𝐹𝐸 jest równy .\n2\n7. |𝑪𝑫| 𝟏\nPolecenie: Wykaż, że = .\n|𝑨𝑩| 𝟓\nOdpowiedź końcowa: trapezu 𝐴𝐵𝐹𝐸 jest równy , więc\nWymagania CKE: VIII.11\nRozwiązanie: Sposób I Przyjmijmy następujące oznaczenia: 𝑎, 𝑏 – długość – odpowiednio – dłuższej i krótszej podstawy trapezu, 𝑑 – długość odcinka łączącego środki ramion trapezu, ℎ – wysokość trapezu. Z własności trapezu otrzymujemy 𝑑 = . Trapezy 𝐸𝐹𝐶𝐷 i 𝐴𝐵𝐹𝐸 mają równe wysokości oraz stosunek pola trapezu 𝐸𝐹𝐶𝐷 do pola trapezu 𝐴𝐵𝐹𝐸 jest równy , więc ⋅(𝑑+𝑏)⋅ 1"
+    },
+    {
+        "task_id": 8,
+        "task_number": "8",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "matematyka"
+        ],
+        "context": "W kartezjańskim układzie współrzędnych (𝑥,𝑦) dane są okręgi 𝒪 oraz 𝒪 o równaniach:\n1 2\n• 𝒪 : (𝑥−1)2 +(𝑦+3)2 = 5\n1\n• 𝒪 : (𝑥−2)2+(𝑦−4)2 = 45.\n2\nTe okręgi przecinają się w punktach 𝐴 oraz 𝐵. Punkt 𝐴 ma pierwszą współrzędną\ndodatnią. Punkt 𝑀 spełnia warunek 𝐴⃗⃗⃗⃗𝑀⃗⃗ = −2⋅𝐵⃗⃗⃗⃗𝑀⃗⃗ .",
+        "exercise": "8. Oblicz współrzędne punktów 𝑨, 𝑩 oraz 𝑴. Zapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_8_answer_page_025.png",
+                "page": 25,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Obliczamy współrzędne punktów 𝐴 oraz 𝐵, w których przecinają się okręgi 𝒪 oraz 𝒪 :",
+            "(𝑥−1)2 +(𝑦+3)2 = 5",
+            "(𝑥−2)2 +(𝑦−4)2 = 45",
+            "(𝑥−1)2 +(𝑦+3)2 −(𝑥−2)2 −(𝑦−4)2 = 5−45",
+            "(𝑥−2)2 +(𝑦−4)2 = 45",
+            "𝑥2 −2𝑥 +1+𝑦2 +6𝑦+9−𝑥2 +4𝑥 −4−𝑦2 +8𝑦−16 = −40",
+            "(𝑥−2)2+(𝑦−4)2 = 45",
+            "2𝑥 +14𝑦 = −30 /:2",
+            "(𝑥−2)2 +(𝑦−4)2 = 45",
+            "𝑥+7𝑦 = −15",
+            "(𝑥−2)2 +(𝑦−4)2 = 45",
+            "𝑥 = −7𝑦−15",
+            "(𝑥−2)2 +(𝑦−4)2 = 45",
+            "𝑥 = −7𝑦−15",
+            "(−7𝑦−15−2)2 +(𝑦−4)2 = 45",
+            "𝑥 = −7𝑦−15",
+            "50𝑦2 +230𝑦+260 = 0",
+            "𝑦 = − lub 𝑦 = −2",
+            "13 13 16",
+            "Gdy 𝑦 = − to wtedy 𝑥 = −7⋅(− )−15 = ."
+        ],
+        "final_answer": "𝐴 = ( ,− ), 𝐵 = (−1,−2)",
+        "requirements": [
+            "IX.R2",
+            "IX.R3"
+        ],
+        "source_page": 25,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 16,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 25
+        },
+        "compact_context": "Zadanie 8\nDane: W kartezjańskim układzie współrzędnych (𝑥,𝑦) dane są okręgi 𝒪 oraz 𝒪 o równaniach:\n1 2\n• 𝒪 : (𝑥−1)2 +(𝑦+3)2 = 5\n1\n• 𝒪 : (𝑥−2)2+(𝑦−4)2 = 45.\n2\nTe okręgi przecinają się w punktach 𝐴 oraz 𝐵. Punkt 𝐴 ma pierwszą współrzędną\ndodatnią. Punkt 𝑀 spełnia warunek 𝐴⃗⃗⃗⃗𝑀⃗⃗ = −2⋅𝐵⃗⃗⃗⃗𝑀⃗⃗ .\nPolecenie: 8. Oblicz współrzędne punktów 𝑨, 𝑩 oraz 𝑴. Zapisz obliczenia.\nOdpowiedź końcowa: 𝐴 = ( ,− ), 𝐵 = (−1,−2)\nWymagania CKE: IX.R2, IX.R3\nRozwiązanie: Obliczamy współrzędne punktów 𝐴 oraz 𝐵, w których przecinają się okręgi 𝒪 oraz 𝒪 : (𝑥−1)2 +(𝑦+3)2 = 5 (𝑥−2)2 +(𝑦−4)2 = 45 (𝑥−1)2 +(𝑦+3)2 −(𝑥−2)2 −(𝑦−4)2 = 5−45 (𝑥−2)2 +(𝑦−4)2 = 45 𝑥2 −2𝑥 +1+𝑦2 +6𝑦+9−𝑥2 +4𝑥 −4−𝑦2 +8𝑦−16 = −40 (𝑥−2)2+(𝑦−4)2 = 45 2𝑥 +14𝑦 = −30 /:2"
+    },
+    {
+        "task_id": 9,
+        "task_number": "9",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "trygonometria",
+            "równania trygonometryczne"
+        ],
+        "context": "",
+        "exercise": "Rozwiąż równanie\n𝟑𝐜𝐨𝐬𝟐𝒙+√𝟑𝐬𝐢𝐧(𝟐𝒙)−𝟑𝐬𝐢𝐧𝟐𝒙 = 𝟎\nw przedziale [−𝝅,𝝅]. Zapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_9_answer_page_028.png",
+                "page": 28,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I (poprzez sinus podwojonego kąta i tangens)",
+            "Stosujemy wzory na sinus podwojonego kąta i przekształcamy równanie",
+            "3cos2𝑥+√3sin(2𝑥)−3sin2𝑥 = 0 do postaci",
+            "3cos2𝑥+2√3sin𝑥cos𝑥 −3sin2𝑥 = 0",
+            "Należy rozważyć dwa przypadki.",
+            "Przypadek 1. (gdy 𝑥 ≠ +𝜋𝑘, gdzie 𝑘 ∈ ℤ).",
+            "Dzielimy obie strony równania 3cos2𝑥 +2√3sin𝑥cos𝑥−3sin2𝑥 = 0 przez cos2𝑥",
+            "i otrzymujemy",
+            "2√3sin𝑥 3sin2𝑥",
+            "3+ − = 0",
+            "cos𝑥 cos2𝑥",
+            "3+2√3tg𝑥−3tg2𝑥 = 0",
+            "−3tg2𝑥 +2√3tg𝑥+3 = 0",
+            "Δ = (2√3) −4⋅(−3)⋅3 = 48",
+            "tg𝑥 = √3 ∨ tg𝑥 = −",
+            "Rozwiązaniami równania tg𝑥 = √3 w zbiorze ℝ są wszystkie liczby postaci +𝜋𝑘,",
+            "gdzie 𝑘 ∈ ℤ. Zatem rozwiązaniami tego równania w przedziale [−𝜋 ,𝜋] są liczby",
+            "(− ) i .",
+            "Rozwiązaniami równania tg𝑥 = − w zbiorze ℝ są wszystkie liczby postaci − +𝜋𝑘,",
+            "gdzie 𝑘 ∈ ℤ. Zatem rozwiązaniami tego równania w przedziale [−𝜋 ,𝜋] są liczby (− )"
+        ],
+        "final_answer": "(− ), (− ), , ",
+        "requirements": [
+            "VII.R6"
+        ],
+        "source_page": 28,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 18,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 28
+        },
+        "compact_context": "Zadanie 9\nPolecenie: Rozwiąż równanie\n𝟑𝐜𝐨𝐬𝟐𝒙+√𝟑𝐬𝐢𝐧(𝟐𝒙)−𝟑𝐬𝐢𝐧𝟐𝒙 = 𝟎\nw przedziale [−𝝅,𝝅]. Zapisz obliczenia.\nOdpowiedź końcowa: (− ), (− ), , \nWymagania CKE: VII.R6\nRozwiązanie: Sposób I (poprzez sinus podwojonego kąta i tangens) Stosujemy wzory na sinus podwojonego kąta i przekształcamy równanie 3cos2𝑥+√3sin(2𝑥)−3sin2𝑥 = 0 do postaci 3cos2𝑥+2√3sin𝑥cos𝑥 −3sin2𝑥 = 0 Należy rozważyć dwa przypadki. Przypadek 1. (gdy 𝑥 ≠ +𝜋𝑘, gdzie 𝑘 ∈ ℤ). Dzielimy obie strony równania 3cos2𝑥 +2√3sin𝑥cos𝑥−3sin2𝑥 = 0 przez cos2𝑥 i otrzymujemy"
+    },
+    {
+        "task_id": 10,
+        "task_number": "10",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "trygonometria",
+            "geometria"
+        ],
+        "context": "Podstawą ostrosłupa 𝐴𝐵𝐶𝐷𝑆 jest kwadrat 𝐴𝐵𝐶𝐷. Krawędź boczna 𝑆𝐴 jest wysokością\nostrosłupa, natomiast krawędź podstawy ma długość 3√34. Cosinus kąta 𝛽 między\n9\nścianami bocznymi 𝐶𝐷𝑆 i 𝐵𝐶𝑆 tego ostrosłupa jest równy (− ).\n25",
+        "exercise": "10. Oblicz pole powierzchni bocznej tego ostrosłupa. Zapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_10_answer_page_037.png",
+                "page": 37,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Sposób I (poprzez 𝐵𝐸, 𝐶𝑆, 𝐴𝑆)",
+            "Niech 𝐸 będzie spodkiem wysokości ściany bocznej 𝐵𝐶𝑆 poprowadzonej",
+            "z wierzchołka 𝐵. Oznaczmy 𝑥 = |𝐵𝐸| (zobacz rysunek).",
+            "𝐴 3√34 𝐵",
+            "Ponieważ ściany boczne 𝐵𝐶𝑆 i 𝐶𝐷𝑆 są trójkątami przystającymi, więc |𝐷𝐸| = |𝐵𝐸| = 𝑥.",
+            "Stosujemy do trójkąta 𝐵𝐸𝐷 twierdzenie cosinusów i otrzymujemy",
+            "|𝐵𝐷|2 = 𝑥2 +𝑥2 −2⋅𝑥 ⋅𝑥⋅cos𝛽",
+            "(3√34⋅√2) = 𝑥2 +𝑥2 −2𝑥2 ⋅(− )",
+            "Stosujemy twierdzenie Pitagorasa do trójkąta 𝐵𝐸𝐶 i obliczamy długość odcinka 𝐶𝐸:",
+            "|𝐶𝐸|2 = |𝐵𝐶|2 −|𝐵𝐸|2",
+            "|𝐶𝐸|2 = (3√34) −152",
+            "|𝐶𝐸| = 9",
+            "Trójkąt 𝐵𝐶𝑆 jest prostokątny, co wynika z twierdzenia o trzech prostych prostopadłych,",
+            "gdyż 𝐴𝐵 ⊥ 𝐵𝐶 i odcinek 𝐴𝐵 jest rzutem prostokątnym odcinka 𝑆𝐵 na płaszczyznę",
+            "Trójkąty 𝐵𝐶𝑆 i 𝐸𝐶𝐵 są podobne (na podstawie cechy kkk podobieństwa trójkątów), więc",
+            "|𝐶𝐸| |𝐵𝐶|",
+            "|𝐵𝐶| |𝑆𝐶|",
+            "3√34 |𝑆𝐶|",
+            "|𝑆𝐶| = 34",
+            "Stosujemy twierdzenie Pitagorasa do trójkąta 𝐴𝐶𝑆 i obliczamy długość odcinka 𝐴𝑆:"
+        ],
+        "final_answer": "918",
+        "requirements": [
+            "X.3",
+            "X.5"
+        ],
+        "source_page": 37,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 20,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 37
+        },
+        "compact_context": "Zadanie 10\nDane: Podstawą ostrosłupa 𝐴𝐵𝐶𝐷𝑆 jest kwadrat 𝐴𝐵𝐶𝐷. Krawędź boczna 𝑆𝐴 jest wysokością\nostrosłupa, natomiast krawędź podstawy ma długość 3√34. Cosinus kąta 𝛽 między\n9\nścianami bocznymi 𝐶𝐷𝑆 i 𝐵𝐶𝑆 tego ostrosłupa jest równy (− ).\n25\nPolecenie: 10. Oblicz pole powierzchni bocznej tego ostrosłupa. Zapisz obliczenia.\nOdpowiedź końcowa: 918\nWymagania CKE: X.3, X.5\nRozwiązanie: Sposób I (poprzez 𝐵𝐸, 𝐶𝑆, 𝐴𝑆) Niech 𝐸 będzie spodkiem wysokości ściany bocznej 𝐵𝐶𝑆 poprowadzonej z wierzchołka 𝐵. Oznaczmy 𝑥 = |𝐵𝐸| (zobacz rysunek). 𝐴 3√34 𝐵 Ponieważ ściany boczne 𝐵𝐶𝑆 i 𝐶𝐷𝑆 są trójkątami przystającymi, więc |𝐷𝐸| = |𝐵𝐸| = 𝑥. Stosujemy do trójkąta 𝐵𝐸𝐷 twierdzenie cosinusów i otrzymujemy |𝐵𝐷|2 = 𝑥2 +𝑥2 −2⋅𝑥 ⋅𝑥⋅cos𝛽 (3√34⋅√2) = 𝑥2 +𝑥2 −2𝑥2 ⋅(− )"
+    },
+    {
+        "task_id": 11,
+        "task_number": "11",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "równania z parametrem",
+            "wzory Viète’a"
+        ],
+        "context": "Funkcja 𝑓 jest określona wzorem\n𝑓(𝑥) = (2−𝑚)𝑥2 −2(2𝑚+1)𝑥+𝑚+8\ndla każdej liczby rzeczywistej 𝑥, gdzie 𝑚 jest liczbą rzeczywistą różną od 2.",
+        "exercise": "11. Wyznacz wszystkie wartości parametru 𝒎, dla których funkcja 𝒇 ma dokładnie dwa\nmiejsca zerowe 𝒙 oraz 𝒙 tego samego znaku, które spełniają warunek\n𝟐\n(𝒙 −𝒙 )𝟐 ≤ 𝟏𝟖𝟎\n𝟏 𝟐\nZapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_11_answer_page_043.png",
+                "page": 43,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Funkcja 𝑓 ma dokładnie dwa miejsca zerowe tylko wówczas, gdy 2−𝑚 ≠ 0 i wyróżnik Δ",
+            "trójmianu (2−𝑚)𝑥2 −2(2𝑚+1)𝑥+𝑚+8 jest dodatni. Rozwiązujemy warunek Δ > 0:",
+            "[−2(2𝑚+1)]2 −4⋅(2−𝑚)(𝑚+8) > 0",
+            "16𝑚2 +16𝑚+4+4𝑚2 +24𝑚−64 > 0",
+            "20𝑚2 +40𝑚 −60 > 0",
+            "20(𝑚−1)(𝑚+3) > 0",
+            "𝑚 ∈ (−∞,−3)∪(1,+∞)",
+            "Miejsca zerowe funkcji 𝑓 mają ten sam znak tylko wtedy, gdy 𝑥 ⋅𝑥 > 0. Rozwiązujemy tę",
+            "nierówność, korzystając ze wzorów Viète’a:",
+            "(𝑚+8)(2−𝑚) > 0 ∧ 𝑚 ≠ 2",
+            "𝑚 ∈ (−8,2)",
+            "Przekształcamy warunek (𝑥 −𝑥 )2 ≤ 180 do postaci pozwalającej na bezpośrednie",
+            "zastosowanie wzorów Viète’a i rozwiązujemy uzyskaną nierówność z niewiadomą 𝑚:",
+            "(𝑥 −𝑥 )2 ≤ 180",
+            "(𝑥 +𝑥 )2 −4⋅𝑥 ⋅𝑥 ≤ 180",
+            "−2(2𝑚+1) 𝑚+8",
+            "[ ] −4⋅ ≤ 180",
+            "16𝑚2 +16𝑚+4 (𝑚+8)(𝑚−2) 180(𝑚−2)2",
+            "+4⋅ − ≤ 0",
+            "(𝑚−2)2 (𝑚−2)2 (𝑚−2)2"
+        ],
+        "final_answer": "(𝑚−2)2 (𝑚−2)2 (𝑚−2)2",
+        "requirements": [
+            "III.R3",
+            "III.R5"
+        ],
+        "source_page": 43,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 22,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 43
+        },
+        "compact_context": "Zadanie 11\nDane: Funkcja 𝑓 jest określona wzorem\n𝑓(𝑥) = (2−𝑚)𝑥2 −2(2𝑚+1)𝑥+𝑚+8\ndla każdej liczby rzeczywistej 𝑥, gdzie 𝑚 jest liczbą rzeczywistą różną od 2.\nPolecenie: 11. Wyznacz wszystkie wartości parametru 𝒎, dla których funkcja 𝒇 ma dokładnie dwa\nmiejsca zerowe 𝒙 oraz 𝒙 tego samego znaku, które spełniają warunek\n𝟐\n(𝒙 −𝒙 )𝟐 ≤ 𝟏𝟖𝟎\n𝟏 𝟐\nZapisz obliczenia.\nOdpowiedź końcowa: (𝑚−2)2 (𝑚−2)2 (𝑚−2)2\nWymagania CKE: III.R3, III.R5\nRozwiązanie: Funkcja 𝑓 ma dokładnie dwa miejsca zerowe tylko wówczas, gdy 2−𝑚 ≠ 0 i wyróżnik Δ trójmianu (2−𝑚)𝑥2 −2(2𝑚+1)𝑥+𝑚+8 jest dodatni. Rozwiązujemy warunek Δ > 0: [−2(2𝑚+1)]2 −4⋅(2−𝑚)(𝑚+8) > 0 16𝑚2 +16𝑚+4+4𝑚2 +24𝑚−64 > 0 20𝑚2 +40𝑚 −60 > 0 20(𝑚−1)(𝑚+3) > 0 𝑚 ∈ (−∞,−3)∪(1,+∞) Miejsca zerowe funkcji 𝑓 mają ten sam znak tylko wtedy, gdy 𝑥 ⋅𝑥 > 0. Rozwiązujemy tę"
+    },
+    {
+        "task_id": "12.1",
+        "task_number": "12.1",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "trygonometria",
+            "geometria"
+        ],
+        "context": "Rozważamy wszystkie stożki, których wysokość jest większa od 5, a odległość środka\npodstawy od tworzącej jest równa 5.",
+        "exercise": "Wykaż, że objętość 𝑽 stożka, jako funkcja wysokości 𝒉 stożka, wyraża się wzorem\n𝝅 𝟐𝟓𝒉𝟑\n𝑽(𝒉) = ⋅\n𝟑 𝒉𝟐 −𝟐𝟓",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_12_1_answer_page_047.png",
+                "page": 47,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Rozpatrzmy dowolny z rozważanych stożków. Przyjmijmy następujące oznaczenia:",
+            "𝐴, 𝐵, 𝐶 – wierzchołki trójkąta, który jest przekrojem osiowym stożka,",
+            "𝐷 – środek podstawy stożka,",
+            "𝐸 – spodek wysokości trójkąta 𝐷𝐵𝐶 opuszczonej z wierzchołka 𝐷 na bok 𝐵𝐶,",
+            "𝑟 – promień podstawy stożka,",
+            "ℎ – wysokość stożka",
+            "(zobacz rysunek).",
+            "Zapisujemy pole trójkąta 𝐷𝐵𝐶 na dwa sposoby i stosujemy twierdzenie Pitagorasa,",
+            "otrzymując:",
+            "⋅|𝐷𝐵|⋅|𝐷𝐶| = ⋅|𝐵𝐶|⋅|𝐷𝐸|",
+            "𝑟ℎ = ⋅√ℎ2 +𝑟2⋅5",
+            "𝑟2ℎ2 = 25ℎ2 +25𝑟2",
+            "Zatem objętość 𝑉 stożka jest równa",
+            "1 1 25ℎ2 𝜋 25ℎ3",
+            "𝑉 = 𝜋𝑟2ℎ = 𝜋⋅ ⋅ℎ = ⋅",
+            "3 3 ℎ2 −25 3 ℎ2 −25",
+            "To należało wykazać."
+        ],
+        "final_answer": "To należało wykazać.",
+        "requirements": [
+            "X.5"
+        ],
+        "source_page": 47,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 25,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 47
+        },
+        "compact_context": "Zadanie 12.1\nDane: Rozważamy wszystkie stożki, których wysokość jest większa od 5, a odległość środka\npodstawy od tworzącej jest równa 5.\nPolecenie: Wykaż, że objętość 𝑽 stożka, jako funkcja wysokości 𝒉 stożka, wyraża się wzorem\n𝝅 𝟐𝟓𝒉𝟑\n𝑽(𝒉) = ⋅\n𝟑 𝒉𝟐 −𝟐𝟓\nOdpowiedź końcowa: To należało wykazać.\nWymagania CKE: X.5\nRozwiązanie: Rozpatrzmy dowolny z rozważanych stożków. Przyjmijmy następujące oznaczenia: 𝐴, 𝐵, 𝐶 – wierzchołki trójkąta, który jest przekrojem osiowym stożka, 𝐷 – środek podstawy stożka, 𝐸 – spodek wysokości trójkąta 𝐷𝐵𝐶 opuszczonej z wierzchołka 𝐷 na bok 𝐵𝐶, 𝑟 – promień podstawy stożka, ℎ – wysokość stożka (zobacz rysunek). Zapisujemy pole trójkąta 𝐷𝐵𝐶 na dwa sposoby i stosujemy twierdzenie Pitagorasa,"
+    },
+    {
+        "task_id": "12.2",
+        "task_number": "12.2",
+        "exam": "matura rozszerzona 2025 maj",
+        "topic": [
+            "ciągi i szeregi",
+            "pochodne",
+            "optymalizacja"
+        ],
+        "context": "Rozważamy wszystkie stożki, których wysokość jest większa od 5, a odległość środka\npodstawy od tworzącej jest równa 5.",
+        "exercise": "Wyznacz wysokość tego z rozważanych stożków, którego objętość jest najmniejsza.\nOblicz tę najmniejszą objętość. Zapisz obliczenia.",
+        "source_images": [
+            {
+                "path": "data/images/matematyka-2025-maj-matura-rozszerzona/task_12_2_answer_page_048.png",
+                "page": 48,
+                "source": "answers_pdf",
+                "role": "solution_reference",
+                "type": "answer_page"
+            }
+        ],
+        "generated_images": [],
+        "solution_steps": [
+            "Obliczamy argument, dla którego funkcja 𝑉 określona wzorem 𝑉(ℎ) = ⋅ dla",
+            "ℎ ∈ (5,+∞) osiąga wartość najmniejszą.",
+            "75ℎ ⋅(ℎ −25)−25ℎ ⋅2ℎ",
+            "Wyznaczamy pochodną funkcji 𝑉: 𝑉′(ℎ) = ⋅ = ⋅",
+            "(ℎ −25) (ℎ −25)",
+            "dla ℎ ∈ (5,+∞).",
+            "Obliczamy miejsca zerowe pochodnej funkcji 𝑉:",
+            "𝑉′(ℎ) = 0",
+            "𝜋 25ℎ2(ℎ2 −75)",
+            "3 (ℎ2 −25)2",
+            "25ℎ2(ℎ2 −75) = 0",
+            "ℎ = 0 ∉ (5,+∞) ∨ ℎ = −5√3 ∉ (5,+∞) ∨ ℎ = 5√3 ∈ (5,+∞)",
+            "Badamy znak pochodnej:",
+            "𝑉′(ℎ) < 0",
+            "𝜋 25ℎ2(ℎ2 −75)",
+            "⋅ < 0 ∧ ℎ ∈ (5,+∞)",
+            "3 (ℎ2 −25)2",
+            "ℎ2(ℎ2 −75) < 0 ∧ ℎ ∈ (5,+∞)",
+            "ℎ2 < 75 ∧ ℎ ∈ (5,+∞)",
+            "ℎ ∈ (5,5√3)"
+        ],
+        "final_answer": "ℎ ∈ (5,5√3)",
+        "requirements": [
+            "XIII.R4",
+            "XIII.R5",
+            "XIII.R6"
+        ],
+        "source_page": 48,
+        "sources": {
+            "tasks_pdf": "matematyka-2025-maj-matura-rozszerzona.pdf",
+            "tasks_page": 26,
+            "answers_pdf": "matematyka-2025-maj-matura-rozszerzona-odpowiedzi.pdf",
+            "answers_page": 48
+        },
+        "compact_context": "Zadanie 12.2\nDane: Rozważamy wszystkie stożki, których wysokość jest większa od 5, a odległość środka\npodstawy od tworzącej jest równa 5.\nPolecenie: Wyznacz wysokość tego z rozważanych stożków, którego objętość jest najmniejsza.\nOblicz tę najmniejszą objętość. Zapisz obliczenia.\nOdpowiedź końcowa: ℎ ∈ (5,5√3)\nWymagania CKE: XIII.R4, XIII.R5, XIII.R6\nRozwiązanie: Obliczamy argument, dla którego funkcja 𝑉 określona wzorem 𝑉(ℎ) = ⋅ dla ℎ ∈ (5,+∞) osiąga wartość najmniejszą. 75ℎ ⋅(ℎ −25)−25ℎ ⋅2ℎ Wyznaczamy pochodną funkcji 𝑉: 𝑉′(ℎ) = ⋅ = ⋅ (ℎ −25) (ℎ −25) dla ℎ ∈ (5,+∞). Obliczamy miejsca zerowe pochodnej funkcji 𝑉: 𝑉′(ℎ) = 0"
+    }
+]

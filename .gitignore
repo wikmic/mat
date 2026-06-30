@@ -1,0 +1,17 @@
+# Klucz API — nigdy nie commitować!
+api_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Dane lokalne
+data/embeddings/
+data/raw/
+
+# Środowisko
+.env
